@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <h2>Admin Panel Controls</h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <a class="btn btn-primary btn-lg w-100" asp-controller="Teachers" asp-action="Index">
+                Teacher Records (CRUD)
+            </a>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <a class="btn btn-success btn-lg w-100" asp-controller="Menus" asp-action="Index">
+                Menu Management (CRUD)
+            </a>
+        </div>
+    </div>
+</div>
